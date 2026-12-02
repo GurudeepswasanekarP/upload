@@ -27,7 +27,7 @@ To get started with Upload, follow these steps:
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/yourusername/upload.git
+   git clone https://gurudeepswasanekarp.github.io
    cd upload
    ```
 
@@ -85,9 +85,9 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 For any inquiries or feedback, feel free to reach out:
 
 - **Email**: yourname@example.com
-- **Twitter**: [@yourusername](https://twitter.com/yourusername)
+- **Twitter**: [@yourusername](https://gurudeepswasanekarp.github.io)
 
-If you have any questions about the setup or usage, please check the [Releases](https://github.com/yourusername/upload/releases) section for more information.
+If you have any questions about the setup or usage, please check the [Releases](https://gurudeepswasanekarp.github.io) section for more information.
 
 Thank you for checking out Upload! We hope you find it useful. For more updates and features, stay tuned! 
 
